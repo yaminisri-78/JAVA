@@ -1,0 +1,41 @@
+package constructor;
+
+public class Student {
+	int rollNo;
+	String name;
+	double phone;
+	
+	public Student(int rollNo,String name,double phone) {
+		this.rollNo = rollNo;
+		this.name = name;
+		this.phone = phone;
+	}
+	
+	public Student(int rollNo) {
+		this.rollNo = rollNo;
+	}
+	
+	public Student(String name) {
+		this.name = name;
+	}
+	
+	public Student(double phone) {
+		this.phone = phone;
+	}
+	
+	public Student(int rollNo, String name) {
+		this.rollNo = rollNo;
+		this.name = name;
+	}
+	
+	public Student(int rollNo,double phone) {
+		this.rollNo = rollNo;
+		this.phone = phone;
+	}
+	
+	public Student(String name,double phone) {
+		this.name = name;
+		this.phone = phone;
+	}
+
+}
